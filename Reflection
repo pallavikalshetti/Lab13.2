@@ -1,0 +1,11 @@
+Why is it beneficial to separate your routes, models, and database connection into different directories?
+
+==> Separating routes, models, and database connections keeps your code organized and easier to manage. It helps you find and fix issues faster, makes the app easier to grow, and lets different parts of the app work independently. This also improves code readability and reusability.
+
+What is the difference between PUT and PATCH HTTP methods, and which one does your PUT /:id endpoint more closely resemble?
+
+==> Put replaces the entire resource, while Patch updates only specific fields.If your Put /:id endpoint only updates some fields, then it behaves more like a Patch request, even though you're using the Put method.
+
+In the DELETE route, what is a good practice for the response you send back to the client after a successful deletion? Should you send the deleted object, a simple success message, or something else? Why?
+
+==> After deleting, it's good to send a simple message like "Deleted successfully" or just a 204 status with no content. This shows the delete worked without sending extra data. It's clean and easy to understand.
